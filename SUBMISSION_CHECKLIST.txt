@@ -1,0 +1,28 @@
+1. DesiFoodBD.ipynb
+   - Contains the full CNN project code: loading dataset, preprocessing, model building, training, evaluation, and predictions.
+
+2. Tasfia_DeshiFoodBD_Model.keras
+   - The final trained CNN model saved in Keras format.
+
+3. history_plot.png
+   - Graph showing the training and validation accuracy and loss over epochs.
+
+4. confusion_matrix.png
+   - Heatmap showing model performance on test images.
+
+5. class_indices.json
+   - JSON file mapping class names to numeric labels.
+
+6. requirements.txt
+   - List of all Python packages needed to run the project.
+
+7. Dataset/
+   - Folder containing subfolders for each class with their images.
+8. Final_Report.pdf
+   - The project report with abstract, methodology, results, and conclusion.
+
+9. README.md
+   - Instructions on how to run the project and brief overview.
+10. demo Mp4 video
+   -Short demonstraton of the model working 
+
